@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>main</class>
+ <widget class="QMainWindow" name="main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuHalaman_Utama">
+    <property name="title">
+     <string>Halaman Utama</string>
+    </property>
+    <addaction name="separator"/>
+    <addaction name="actionData_Admin"/>
+    <addaction name="actionData_Supplier"/>
+    <addaction name="actionData_Bahan_Baku"/>
+    <addaction name="actionData_Stok"/>
+    <addaction name="actionData_Pengolahan_Produksi"/>
+    <addaction name="actionData_Laporan"/>
+   </widget>
+   <addaction name="menuHalaman_Utama"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionData_Admin">
+   <property name="text">
+    <string>Data Admin</string>
+   </property>
+  </action>
+  <action name="actionData_Supplier">
+   <property name="text">
+    <string>Data Supplier</string>
+   </property>
+  </action>
+  <action name="actionData_Bahan_Baku">
+   <property name="text">
+    <string>Data Bahan Baku</string>
+   </property>
+  </action>
+  <action name="actionData_Stok">
+   <property name="text">
+    <string>Data Stok</string>
+   </property>
+  </action>
+  <action name="actionData_Pengolahan_Produksi">
+   <property name="text">
+    <string>Data Pengolahan Produksi</string>
+   </property>
+  </action>
+  <action name="actionData_Laporan">
+   <property name="text">
+    <string>Data Laporan</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

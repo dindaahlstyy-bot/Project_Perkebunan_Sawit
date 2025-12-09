@@ -1,0 +1,5 @@
+[project]
+name = "PySide Widgets Project"
+
+[tool.pyside6-project]
+files = ["BahanBaku.py", "Laporan.py", "PengolahanProduksi.py", "Stok.py", "Supplier.py", "admin.py", "crud_admin.py", "crud_bahanbaku.py", "crud_laporan.py", "crud_pengolahanproduksi.py", "crud_stok.py", "crud_supplier.py", "formAdmin.ui", "formBahanBaku.ui", "formLaporan.ui", "formPengolahanProduksi.ui", "formStok.ui", "formSupplier.ui", "koneksi.py", "main.py", "main.ui"]
